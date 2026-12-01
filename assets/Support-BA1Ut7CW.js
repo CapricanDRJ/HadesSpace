@@ -1,1 +1,0 @@
-import{_ as r}from"./ModulePage.vue_vue_type_script_setup_true_lang-7pw7hZHH.js";import{c as t,o}from"./index-DYvJt3iR.js";import"./Page-uTCPdman.js";import"./Data-QHdyMgoh.js";import"./globals-CcfoU8Dw.js";import"./sec2str-QBUV4qyX.js";const u={__name:"Support",setup(p){return(a,e)=>(o(),t(r,{type:"Support",portrait:"portrait_TurretLaser.png"}))}};export{u as default};
