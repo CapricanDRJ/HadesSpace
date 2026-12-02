@@ -1,1 +1,0 @@
-import{_ as r}from"./ModulePage.vue_vue_type_script_setup_true_lang-BQTJaCfs.js";import{c as t,o}from"./index-DQGCjPhh.js";import"./Page-B7weP1kV.js";import"./Data-CGXQt2uc.js";import"./globals-CcfoU8Dw.js";import"./sec2str-D6fbHzbe.js";const f={__name:"Trade",setup(p){return(e,a)=>(o(),t(r,{type:"Trade",portrait:"portrait_ShipmentDrone.png"}))}};export{f as default};
