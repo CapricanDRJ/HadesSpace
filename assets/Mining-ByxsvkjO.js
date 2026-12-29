@@ -1,1 +1,0 @@
-import{_ as r}from"./ModulePage.vue_vue_type_script_setup_true_lang-BaX7EomZ.js";import{c as t,o}from"./index-B2JBTGNa.js";import"./Page-BRgYZtV2.js";import"./Data-CtThO7yM.js";import"./globals-B5dNsj_m.js";import"./sec2str-CnhPyUrY.js";const f={__name:"Mining",setup(i){return(p,_)=>(o(),t(r,{type:"Mining",portrait:"portrait_Asteroids_cr.png"}))}};export{f as default};
