@@ -1,1 +1,0 @@
-import{_ as r}from"./ModulePage.vue_vue_type_script_setup_true_lang-D4fHH8tm.js";import{c as t,o}from"./index-D9bcG6fT.js";import"./Page-DXGJEVkZ.js";import"./Data-CIDn0A6S.js";import"./globals-B5dNsj_m.js";import"./sec2str-lQUHAIvJ.js";const f={__name:"Shield",setup(e){return(p,i)=>(o(),t(r,{type:"Shield",portrait:"portrait_CerberusPhoenix.jpg"}))}};export{f as default};
